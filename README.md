@@ -3,7 +3,7 @@
 Creator from India building daily games and tools for a global audience.
 
 ## 🎮 Play my games
-- **[Playpost](https://dharmeshtal85-blip.github.io/playpost/)** — every daily game, one stop. 96+ daily games in 9 languages, with a new drop every day at 6 AM Pacific (19:30 IST).
+- **[Playpost](https://dharmeshtal85-blip.github.io/playpost/)** — every daily game, one stop. 106+ daily games in 9 languages, with a new drop every day at 6 AM Pacific (19:30 IST).
 - **[Milepost](https://dharmeshtal85-blip.github.io/milepost-game/)** — the daily road-trip game where rarer answers drive you further.
 
 ## 🛠️ What I build
