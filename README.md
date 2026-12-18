@@ -3,7 +3,7 @@
 Creator from India building daily games and tools for a global audience.
 
 ## 🎮 Play my games
-- **[Playpost Daily](https://dharmeshtal85-blip.github.io/playpost/?utm_source=github&utm_medium=referral&utm_campaign=profile)** — every daily game, one stop. 974 free daily games in 9 languages, with new drops twice a day at 6 AM & 6 PM Pacific.
+- **[Playpost Daily](https://dharmeshtal85-blip.github.io/playpost/?utm_source=github&utm_medium=referral&utm_campaign=profile)** — every daily game, one stop. 1,092 free daily games in 9 languages, with new drops twice a day at 6 AM & 6 PM Pacific.
 - **[No sign-up daily games](https://dharmeshtal85-blip.github.io/playpost/no-sign-up-daily-games/?utm_source=github&utm_medium=referral&utm_campaign=profile)** — start playing in your browser, no account or download.
 - **[Milepost](https://dharmeshtal85-blip.github.io/milepost-game/)** — the daily road-trip game where rarer answers drive you further.
 
